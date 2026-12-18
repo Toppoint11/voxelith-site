@@ -1,2 +1,3 @@
-# voxelith-site
-Voxelith privacy policy and support pages
+# voxelith.app
+
+The Voxelith website: home page, privacy policy and support. Published with GitHub Pages at https://voxelith.app.
